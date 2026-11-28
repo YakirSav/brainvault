@@ -19,4 +19,6 @@ Based on research of the top pins in our niches (Christmas party games, large pr
 16. Before sending: an independent reviewer compares each pin with the top Pinterest search results for its keyword. Anything below their level is redone.
 17. Every pin comes with: Title (≤100 chars, keyword first), Description (2–3 sentences, ~220 chars, keywords natural), Link, Board. Boards: Christmas Bingo Printables, Christmas Games for Kids, Christmas Party Ideas, Printable Activities for Kids, Brain Games & Activities for Seniors.
 
+Builder: tools/pin3.py (approved layout 2026-11-28: xmas_bg/senior_bg, headline, place, sticker, stats, footer, conv_card). Fonts: Fredoka (Christmas), Outfit (seniors), Plus Jakarta Sans.
+
 Assets: site repo main branch (pins/, img/, peek/<product>/1-6.jpg, free/*.pdf). Product facts: index.html product cards and guide pages.
