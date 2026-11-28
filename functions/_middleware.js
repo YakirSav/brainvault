@@ -3,7 +3,7 @@ export async function onRequest(context) {
   const url = new URL(context.request.url);
   if (url.hostname === "brainvaultbooks.pages.dev" || url.hostname === "www.brainvaultbooks.com") {
     url.hostname = "brainvaultbooks.com"; url.protocol = "https:"; url.port = "";
-    return Response.redirect(url.toString(), 301);
+    return new Response(null, { status: 301, headers: { Location: url.toString(), "Cache-Control": "public, max-age=86400" } });
   }
   return context.next();
 }
