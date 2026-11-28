@@ -30,3 +30,6 @@ Assets: site repo main branch (pins/, img/, peek/<product>/1-6.jpg, free/*.pdf).
 4. Any AI-altered product material is replaced with ORIGINAL pixels (tools/pinfix: SIFT homography warp of the original page/cover onto the AI layout, protect stickers/labels, inpaint leftovers). Small text edits are re-drawn in a matching font. Recheck only the fixed pins.
 5. Publish in Pinterest via Claude in Chrome (account BrainVault Publications) after the owner's OK: title, description, link, board, toggle "AI-modified" ON (and "includes AI-generated person" ON when people appear). Verify on the profile's Created tab.
 Code-drawn pins are rejected by the owner – don't produce them.
+
+## Lesson (2026-11-29)
+Never put a page next to a product cover unless it is a real page FROM THAT PRODUCT (owner caught a free word search shown beside the In the Kitchen book). A free printable may only appear clearly labelled "FREE PRINTABLE" and apart from paid products; a FREE sticker must never sit on a paid product's page. Real interior pages: render them from the product PDF the owner supplies (ask for it if missing).
