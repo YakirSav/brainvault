@@ -22,3 +22,11 @@ Based on research of the top pins in our niches (Christmas party games, large pr
 Builder: tools/pin3.py (approved layout 2026-11-28: xmas_bg/senior_bg, headline, place, sticker, stats, footer, conv_card). Fonts: Fredoka (Christmas), Outfit (seniors), Plus Jakarta Sans.
 
 Assets: site repo main branch (pins/, img/, peek/<product>/1-6.jpg, free/*.pdf). Product facts: index.html product cards and guide pages.
+
+## Workflow (approved 2026-11-29)
+1. Claude prepares ONE copy-ready English prompt for ChatGPT (all pins of the day) + the real reference images (sent individually as images, named ref*-...): logo, real pages/covers/cards/listing images.
+2. The owner pastes it in ChatGPT, attaches the images, and sends the generated pins back.
+3. Claude runs a strict independent QA: every claim vs verified facts, product material vs originals letter by letter, proofreading, logic (free vs paid), visual artifacts, rules (logo bottom-left, no price, no Amazon logo imitation, no medical claims).
+4. Any AI-altered product material is replaced with ORIGINAL pixels (tools/pinfix: SIFT homography warp of the original page/cover onto the AI layout, protect stickers/labels, inpaint leftovers). Small text edits are re-drawn in a matching font. Recheck only the fixed pins.
+5. Publish in Pinterest via Claude in Chrome (account BrainVault Publications) after the owner's OK: title, description, link, board, toggle "AI-modified" ON (and "includes AI-generated person" ON when people appear). Verify on the profile's Created tab.
+Code-drawn pins are rejected by the owner – don't produce them.
