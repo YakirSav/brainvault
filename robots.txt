@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brainvaultbooks.pages.dev/sitemap.xml
+Sitemap: https://brainvaultbooks.com/sitemap.xml
