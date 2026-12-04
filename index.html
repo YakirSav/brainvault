@@ -335,6 +335,19 @@ nav .links .a11y span{position:absolute;width:1px;height:1px;overflow:hidden;cli
 nav .links .btn-blue{margin-right:2px}
 #mmenu .btn-blue{margin-bottom:10px}
 @media(max-width:1080px){nav .links .btn-blue{display:none!important}}
+
+.asband{display:grid;grid-template-columns:1.25fr 1fr;padding:0!important;background:#f6f2ea;color:#1b2430;min-height:460px}
+.as-img{position:relative;overflow:hidden}
+.as-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.asband:hover .as-img img{transform:scale(1.03)}
+.as-txt{display:flex;flex-direction:column;justify-content:center;padding:64px clamp(32px,6vw,96px)}
+.as-kick{margin:0 0 18px;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:#6b7480;font-weight:600}
+.asband h2{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(34px,3.6vw,52px);line-height:1.08;margin:0 0 18px;color:#1b2430;letter-spacing:-.01em}
+.as-sub{margin:0 0 32px;font-size:17.5px;line-height:1.65;color:#4a5561;max-width:420px}
+.as-btn{align-self:flex-start;display:inline-block;padding:15px 30px;border:1px solid #1b2430;color:#1b2430!important;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;transition:background .3s,color .3s}
+.as-btn:hover,.as-btn:focus-visible{background:#1b2430;color:#fff!important}
+@media(max-width:860px){.asband{grid-template-columns:1fr;min-height:0}.as-img{aspect-ratio:16/10}.as-txt{padding:40px 24px 48px;text-align:center;align-items:center}.as-btn{align-self:center}.as-sub{font-size:16.5px}}
+@media(prefers-reduced-motion:reduce){.as-img img{transition:none}}
 </style>
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png?v=3">
@@ -375,7 +388,7 @@ nav .links .btn-blue{margin-right:2px}
  <div class="eyebrow">Printable games &amp; activity books</div>
  <h1 style="margin-top:14px">Printables that bring people <em>together</em>.</h1>
  <p>Games, puzzles and activity books for kids, families and seniors—designed with care, delivered instantly, ready to print at home or at school.</p>
- <div class="cta"><a class="btn btn-gold btn-lg" href="https://www.etsy.com/shop/BrainVaultBooks">Shop on Etsy</a><a class="btn btn-line" href="#finder">Find the perfect printable</a></div>
+ <div class="cta"><a class="btn btn-gold btn-lg" href="https://www.etsy.com/shop/BrainVaultBooks">Shop on Etsy</a><a class="btn btn-blue btn-lg" href="/art/">Art Studio</a><a class="btn btn-line" href="#finder">Find the perfect printable</a></div>
 </div></header>
 
 <div class="strip"><div class="wrap">
@@ -403,6 +416,15 @@ nav .links .btn-blue{margin-right:2px}
  <div class="brandvid"><video playsinline preload="none" poster="img/brand_poster.webp?v=3" aria-label="BrainVault Publications brand film" aria-describedby="vd_brand"><source src="img/brand.mp4" type="video/mp4"></video><p class="vh" id="vd_brand">A 30-second film with music and no speech. Children and grandparents solve word puzzles together at a kitchen table, with the words Moments Together, Memories That Matter and Joy in Every Page. It ends with BrainVault puzzle books and the BrainVault logo.</p><button type="button" class="play" aria-label="Play the BrainVault film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button></div>
 </div></section>
 
+<section class="asband" aria-label="BrainVault Art Studio">
+ <div class="as-img"><img src="/img/art/h-tide.webp?v=15" alt="Tidepool Studies prints styled in a coastal living room" width="1600" height="900" loading="lazy"></div>
+ <div class="as-txt">
+  <p class="as-kick">BrainVault Art Studio</p>
+  <h2>Art for the walls you live with.</h2>
+  <p class="as-sub">Printable wall art for kitchens, coffee corners and coastal rooms.</p>
+  <a class="as-btn" href="/art/">Visit the Art Studio</a>
+ </div>
+</section>
 <section id="collections" class="collections"><div class="wrap">
  <div class="head"><div class="eyebrow">Our collections</div><h2>Something for every age</h2><p>Different ages, one idea: time well spent together, on paper.</p></div>
  <div class="coll">
