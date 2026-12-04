@@ -21,3 +21,12 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: 6c6aad36ce471412ad857237fe0e02a9
           command: pages deploy dist --project-name=brainvaultbooks --branch=main --commit-dirty=true
+      - name: Ping IndexNow (Bing, Yandex, Seznam...)
+        if: steps.tok.outputs.ok == 'true'
+        continue-on-error: true
+        run: |
+          sleep 20
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's#</\?loc>##g' | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          curl -s -o /dev/null -w "IndexNow %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -d "{\"host\":\"brainvaultbooks.com\",\"key\":\"f7342bae9751d1a18e9e19132769334b\",\"keyLocation\":\"https://brainvaultbooks.com/f7342bae9751d1a18e9e19132769334b.txt\",\"urlList\":$URLS}"
