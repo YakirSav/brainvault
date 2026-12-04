@@ -24,3 +24,11 @@ Use: Kling clip = 3–5 s hook; then real product shots; titles, captions, music
 - Delivered in two versions: Etsy 4:5 (1080x1350) and Pinterest/Shorts 9:16 (1080x1920); nothing cut, nothing overlapping.
 - Voice per category as in PIN_RULES.md. Original or public-domain music only.
 - Owner reviews the sample before any batch.
+
+## Efficiency + design rules (owner, 2026-12-04, mandatory)
+- Credits are precious. Flow per video: (1) make the first frame as a Kling IMAGE (4 credits/image, 9:16, full-bleed) and get the owner's OK on the frame; (2) only then ONE video generation from the approved frame; (3) test motion at 720p / Kling 4.0 Flash when unsure, 1080p only for the final.
+- Never generate a clip the owner didn't ask for; never "try" a different concept without asking first.
+- Ad style only: full-screen vertical scene, people enjoying the product naturally, product clearly visible in use.
+- No frames, boxes, pills, blurred side bars, stickers or pasted elements. No text over the scene except the ending.
+- Ending: the scene itself softly darkens; product name in refined typography + "Available on Etsy". Clean, premium, no cheap fonts, no buttons.
+- Music: real licensed/royalty-free track (owner supplies or approves), never self-synthesized.
