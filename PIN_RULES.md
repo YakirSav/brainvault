@@ -33,3 +33,16 @@ Code-drawn pins are rejected by the owner – don't produce them.
 
 ## Lesson (2026-11-29)
 Never put a page next to a product cover unless it is a real page FROM THAT PRODUCT (owner caught a free word search shown beside the In the Kitchen book). A free printable may only appear clearly labelled "FREE PRINTABLE" and apart from paid products; a FREE sticker must never sit on a paid product's page. Real interior pages: render them from the product PDF the owner supplies (ask for it if missing).
+
+## Strategy update 2026-12-04 (owner, from the 4.12.2026 sales research). All design rules above stay. This section overrides rules 14–15 where they differ.
+1. Focus on 8 flagship products: Detective kit "A Whistle in the Wrong Wing" (etsy 4625823838), Pirate kit "Ahoy! Find the Birthday Bell!" (4626682391), Birthday Adventure Trio – all 3 kits (4626694160); Conversation Cards "Everyday Memories" (4624771899) + All 5 decks (4624832148); Everyday Moments Vol. 1 "In the Kitchen" (4624298390); Valentine Picture Bingo (4625492854); Tidepool Studies coastal set (4631830656).
+2. Christmas until 20.12: half of each day's pins on Christmas products – Christmas Party Games bundle for kids (4624838355), Christmas Picture Bingo (4624565317), Left-Right "Where Will Your Gift Land?" (4624746772), Christmas Trivia (4623554509), Parlor Game Book (4623571639); the other half on the flagships. Angle = last-minute buying ("Last-minute Christmas party game — instant download, print tonight", "No shipping, no waiting — print & play today"). Keywords: last minute christmas games, printable christmas party games, christmas games for family. From 21.12: no new Christmas pins; flagships + Valentine. Christmas pins are never deleted. The owner's Christmas books (Yesteryear series) are never changed – pins only.
+3. 3–4 NEW pins a day: new image, new text, new keywords on every pin. No re-saving old pins, never the same image twice for the same link.
+4. Main keyword at the start of the title; the same keywords in title, description and alt text (alt text is mandatory on every pin). Link = the product's own page, never the shop.
+5. After publishing, also save the pin to other relevant boards from the existing list.
+6. Each pin opens with the audience sales line: kids/party "Print tonight, play tomorrow — ready in 15 minutes"; seniors/caregivers "For calm, warm visits — large-print prompts"; classroom "One print run covers a class of 30 — works for non-readers"; family holiday "Gets everyone laughing, age 10 to 90, zero prep". Every number on a pin must match the product. Dementia products: no medical promise of any kind.
+7. Valentine's: from early January most pins on Valentine Bingo, Scavenger Hunt (4625637170) and Left-Right (4625373820), aimed at teachers and parents for class parties.
+8. When free sample pages exist on the site: one pin each with a FREE PRINTABLE sticker, linking to the site page (which links to the Etsy product).
+9. Share & Save links only after the owner approves joining; until then keep the direct listing links.
+10. Measure only outbound clicks and saves. Per-pin reports on day 30, 60 and 90; pins with clicks get more variations, pins with nothing get replaced.
+11. Rich Pins must be active on the account (checked 2026-12-04, see log).
