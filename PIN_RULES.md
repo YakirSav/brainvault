@@ -55,3 +55,4 @@ Never put a page next to a product cover unless it is a real page FROM THAT PROD
    - Large-print puzzle gift books (Golden Years etc., bought by family as a gift): light warm humour like "Word Search Mom Can Actually Read" is fine, never about age or memory.
    - Christmas/Valentine family and class games: fun and witty (rule 12), class pins speak to teachers.
 15. Art pins approved by the owner (2026-12-04): Retro Coffee Bar (4631097260), Italian Pantry (4631788293), Coastal Wedding Clipart (4631856978) and Tidepool (flagship). From 21.12 one art pin a day on the board "Printable Wall Art", voice per rule 14 (professional, inviting, selling). No new art products are being made.
+16. Pin designs ONLY through ChatGPT (owner, 2026-12-04, repeated). Never draw or generate pin designs in code or with any other tool; Claude only prepares the prompt + real references, then QA and pixel-fixes of product material.
