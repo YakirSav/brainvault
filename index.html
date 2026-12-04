@@ -106,7 +106,7 @@ section{padding:96px 0}
 .feature ul{list-style:none;padding:0;margin:0 0 30px}
 .feature li{padding:10px 0;border-bottom:1px solid rgba(201,162,90,.2);font-size:16px}
 .feature li:before{content:"✦";color:var(--gold);margin-right:12px}
-.feature .img{background:url(img/xmas_books_card.webp?v=6) center/cover}
+.feature .img{background:url(img/xmas_books_card.webp?v=7) center/cover}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .step{text-align:center;padding:10px 18px}
@@ -151,8 +151,6 @@ section{padding:96px 0}
 .gbtn.alt{background:#fff;color:#1c1714;border:1px solid #e6d9c6}
 @media(max-width:600px){.gbtn{font-size:12.5px;padding:9px 8px}}
 .gbtn.alt b{color:#8a6a2f}.gbtn.alt:hover{background:#fbf6ee}
-#salebar{background:#b0263a;color:#fff;text-align:center;font-size:14px;padding:9px 14px;line-height:1.4}
-#salebar a{color:#fff;font-weight:800;text-decoration:underline;margin-left:6px}
 .pr s{opacity:.6;font-weight:600;margin-right:5px}
 .games.two{grid-template-columns:repeat(2,1fr);max-width:900px;margin:0 auto}
 .games.two .game img,.games.three .game img{aspect-ratio:4/3}
@@ -287,7 +285,6 @@ footer .fl a:hover{color:var(--gold2)}
 .peek{min-width:42px;min-height:42px;justify-content:center}
 .vlist .buy{padding:11px 16px}
 footer .fl a{display:inline-block;padding:8px 2px}
-#salebar a{display:inline-block;padding:4px 0}
 #collections .coll,#guides .coll{display:flex;flex-wrap:wrap;justify-content:center}
 #collections .coll .card,#guides .coll .card{flex:0 1 calc((100% - 52px)/3)}
 @media(max-width:900px){#collections .coll .card,#guides .coll .card{flex-basis:100%}}
@@ -373,9 +370,9 @@ nav .links .btn-blue{margin-right:2px}
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 
-<div id="salebar" role="region" aria-label="Sale" hidden><b>Black Friday Sale:</b> 25% off everything on Etsy, through Mon, Nov 30. <a href="https://www.etsy.com/shop/BrainVaultBooks">Shop the sale →</a></div>
+
 <nav aria-label="Main"><div class="wrap">
- <a href="#"><img src="img/logo_gold.webp?v=4" alt="BrainVault Publications" width="247" height="74"></a><a class="artbadge" href="/art/"><img src="img/logo_art_studio.webp?v=3" alt="BrainVault Art Studio" width="1444" height="378"></a>
+ <a href="#"><img src="img/logo_gold.webp?v=4" alt="BrainVault Publications" width="247" height="74"></a><a class="artbadge" href="/art/"><img src="img/logo_art_studio.webp?v=4" alt="BrainVault Art Studio" width="600" height="157"></a>
  <div class="links"><a class="a11y" href="/accessibility" title="Accessibility statement" aria-label="Accessibility statement"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="6.2" r="1.7" fill="currentColor"/><path d="M6.5 9.3 12 10.4l5.5-1.1M12 10.4v4.1m0 0-2.6 4.7m2.6-4.7 2.6 4.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Accessibility</span></a><a href="#finder">Find a Printable</a><a href="#christmas" data-season="xmas">Christmas</a><a href="#valentine" data-season="val">Valentine's Day</a><a href="#party">Party Kits</a><a href="#cognitive">Cognitive Activities</a><a href="#amazon">Paperbacks</a><a href="/blog/">Blog</a><a class="pin" href="https://www.pinterest.com/brainvaultbooks/" aria-label="BrainVault on Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0a12 12 0 0 0-4.37 23.17c-.1-.94-.2-2.4.04-3.43l1.4-5.96s-.36-.72-.36-1.78c0-1.67.97-2.92 2.17-2.92 1.02 0 1.52.77 1.52 1.69 0 1.03-.66 2.57-1 4-.28 1.2.6 2.17 1.78 2.17 2.13 0 3.77-2.25 3.77-5.5 0-2.87-2.07-4.88-5.02-4.88-3.42 0-5.43 2.57-5.43 5.22 0 1.03.4 2.14.9 2.74.1.12.11.22.08.34l-.33 1.37c-.05.22-.18.27-.41.16-1.5-.7-2.43-2.89-2.43-4.65 0-3.78 2.75-7.26 7.92-7.26 4.16 0 7.4 2.97 7.4 6.93 0 4.13-2.6 7.46-6.22 7.46-1.21 0-2.36-.63-2.75-1.38l-.75 2.85c-.27 1.04-1 2.35-1.49 3.15A12 12 0 1 0 12 0z"/></svg></a><a class="btn btn-blue" href="/art/">Art Studio</a><a class="btn btn-gold" href="https://www.etsy.com/shop/BrainVaultBooks">Shop on Etsy</a><button type="button" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button></div>
 </div>
 <div id="mmenu" hidden><div class="wrap">
@@ -417,7 +414,7 @@ nav .links .btn-blue{margin-right:2px}
 </div></section>
 
 <section class="asband" aria-label="BrainVault Art Studio">
- <div class="as-img"><img src="/img/art/h-tide.webp?v=15" alt="Tidepool Studies prints styled in a coastal living room" width="1600" height="900" loading="lazy"></div>
+ <div class="as-img"><img src="/img/art/h-tide.webp?v=16" alt="Tidepool Studies prints styled in a coastal living room" width="1600" height="900" loading="lazy"></div>
  <div class="as-txt">
   <p class="as-kick">BrainVault Art Studio</p>
   <h2>Art for the walls you live with.</h2>
@@ -428,26 +425,25 @@ nav .links .btn-blue{margin-right:2px}
 <section id="collections" class="collections"><div class="wrap">
  <div class="head"><div class="eyebrow">Our collections</div><h2>Something for every age</h2><p>Different ages, one idea: time well spent together, on paper.</p></div>
  <div class="coll">
-  <a class="card" data-season="xmas" href="#christmas"><div class="img" style="background-image:url(img/g_xmas.webp?v=3)"></div><div class="t"><span class="badge tb">Kids · ages 3–10</span><h3>Christmas Games for Kids</h3><p>Picture bingo, a left-right gift exchange, a scavenger hunt and an 80-activity pack for class parties and Christmas break.</p><span class="more">From <span class="pr" data-p="3.99">$3.99</span> · See the games →</span></div></a>
-  <a class="card" data-season="xmas" href="#books"><div class="img" style="background-image:url(img/xmas_books_card.webp?v=6)"></div><div class="t"><span class="badge tb">Family</span><h3>Christmas Activity Books</h3><p>Five printable books for cozy evenings: Christmas trivia, large-print word searches, coloring, word games and party games.</p><span class="more">From <span class="pr" data-p="4.99">$4.99</span> · See the books →</span></div></a>
-  <a class="card" data-val="1" href="#valentine"><div class="img" style="background-image:url(img/vleft_65.webp?v=3)"></div><div class="t"><span class="badge tb">Kids · ages 3–10</span><h3>Valentine Games for Kids</h3><p>Picture bingo, a picture-and-riddle scavenger hunt and a left-right party game for class parties and family fun.</p><span class="more">From <span class="pr" data-p="2.99">$2.99</span> · See the games →</span></div></a>
+  <a class="card" data-season="xmas" href="#christmas"><div class="img" style="background-image:url(img/g_xmas.webp?v=4)"></div><div class="t"><span class="badge tb">Kids · ages 3–10</span><h3>Christmas Games for Kids</h3><p>Picture bingo, a left-right gift exchange, a scavenger hunt and an 80-activity pack for class parties and Christmas break.</p><span class="more">From <span class="pr" data-p="3.99">$3.99</span> · See the games →</span></div></a>
+  <a class="card" data-season="xmas" href="#books"><div class="img" style="background-image:url(img/xmas_books_card.webp?v=7)"></div><div class="t"><span class="badge tb">Family</span><h3>Christmas Activity Books</h3><p>Five printable books for cozy evenings: Christmas trivia, large-print word searches, coloring, word games and party games.</p><span class="more">From <span class="pr" data-p="4.99">$4.99</span> · See the books →</span></div></a>
+  <a class="card" data-val="1" href="#valentine"><div class="img" style="background-image:url(img/vleft_65.webp?v=4)"></div><div class="t"><span class="badge tb">Kids · ages 3–10</span><h3>Valentine Games for Kids</h3><p>Picture bingo, a picture-and-riddle scavenger hunt and a left-right party game for class parties and family fun.</p><span class="more">From <span class="pr" data-p="2.99">$2.99</span> · See the games →</span></div></a>
   <a class="card" href="#party"><div class="img" style="background-image:url(img/detective.webp?v=3)"></div><div class="t"><span class="badge tb">Kids · ages 8–11</span><h3>Adventure Party Kits</h3><p>Printable birthday adventures where kids team up to solve puzzles: a detective mystery and two treasure hunts.</p><span class="more">From <span class="pr" data-p="5.99">$5.99</span> · See the kits →</span></div></a>
   <a class="card" href="#cognitive"><div class="img" style="background-image:url(img/seniors.webp?v=3)"></div><div class="t"><span class="badge tb">Seniors</span><h3>For Seniors &amp; Their Families</h3><p>Large-print activity books and conversation cards made for calm, shared time with older adults and their families.</p><span class="more">From <span class="pr" data-p="3.99">$3.99</span> · See the series →</span></div></a>
-  <a class="card" href="#amazon"><div class="img" style="background-image:url(img/paperbacks2.webp?v=3)"></div><div class="t"><span class="badge tb">Paperbacks</span><h3>Puzzle Books in Print</h3><p>Word search and sudoku paperbacks for adults and seniors, printed and shipped by Amazon.</p><span class="more">See the books →</span></div></a>
+  <a class="card" href="#amazon"><div class="img" style="background-image:url(img/paperbacks2.webp?v=4)"></div><div class="t"><span class="badge tb">Paperbacks</span><h3>Puzzle Books in Print</h3><p>Word search and sudoku paperbacks for adults and seniors, printed and shipped by Amazon.</p><span class="more">See the books →</span></div></a>
  </div>
 </div></section>
 
 <section id="art" class="artband"><div class="wrap">
  <div class="artin">
   <div class="arttx">
-   <div class="eyebrow">New in the shop</div>
-   <h2>BrainVault Art Studio</h2>
+      <h2>BrainVault Art Studio</h2>
    <p>Printable wall art and vintage clipart you download, print and frame yourself. Each wall art set comes in the ratios standard frames use, from small kitchen frames to large gallery prints.</p>
    <a class="btn btn-gold btn-lg" href="/art/">Explore the Art Studio →</a>
   </div>
   <div class="arttiles">
    <a href="/art/#retro-coffee"><img src="img/art/coffee-close.webp?v=3" alt="" loading="lazy" width="900" height="900"><span>Retro Coffee Bar<small>Set of 3 <span class="pr" data-p="7.90">$7.90</span></small></span></a>
-   <a href="/art/#italian-pantry"><img src="img/art/italian.webp?v=3" alt="" loading="lazy" width="900" height="900"><span>Italian Pantry<small>Set of 3 <span class="pr" data-p="7.90">$7.90</span></small></span></a>
+   <a href="/art/#italian-pantry"><img src="img/art/italian.webp?v=4" alt="" loading="lazy" width="900" height="900"><span>Italian Pantry<small>Set of 3 <span class="pr" data-p="7.90">$7.90</span></small></span></a>
    <a href="/art/#tidepool-studies"><img src="img/art/tidepool.webp?v=3" alt="" loading="lazy" width="900" height="900"><span>Tidepool Studies<small>Set of 6 <span class="pr" data-p="7.90">$7.90</span></small></span></a>
    <a href="/art/#coastal-clipart"><img src="img/art/clipart.webp?v=3" alt="" loading="lazy" width="900" height="900"><span>Coastal Wedding Clipart<small>24 PNGs <span class="pr" data-p="4.90">$4.90</span></small></span></a>
   </div>
@@ -481,7 +477,7 @@ nav .links .btn-blue{margin-right:2px}
    <ul><li>50 picture bingo cards + calling cards</li><li>Left-right gift exchange stories</li><li>Picture &amp; riddle scavenger hunt</li><li>80-activity kids pack</li></ul>
    <p class="fsave">About half the price of buying the four games separately.</p>
    <a class="btn btn-gold" href="https://www.etsy.com/listing/4624838355">Get all 4 games · <span class="pr" data-p="9.99">$9.99</span></a></div>
-  <div class="img" style="background-image:url(img/g_xmas.webp?v=3)"></div>
+  <div class="img" style="background-image:url(img/g_xmas.webp?v=4)"></div>
  </div>
  <div style="height:64px" id="books"></div>
  <div class="head"><div class="eyebrow">For adults &amp; families</div><h2>Christmas Activity Books</h2><p>Five printable books for cozy evenings. Buy each of the five from <span class="pr" data-p="4.99">$4.99</span>, or get all five together for <span class="pr" data-p="19.99">$19.99</span>.</p></div>
@@ -542,7 +538,7 @@ nav .links .btn-blue{margin-right:2px}
 
 <section id="guides" style="background:var(--sand)"><div class="wrap">
  <div class="head"><div class="eyebrow">Ideas &amp; guides</div><h2>Plans, tips and free printables</h2><p>Practical guides for parents, teachers and care partners, each with a free printable to download. <a href="/blog/" style="color:var(--red);font-weight:800;white-space:nowrap">Visit the blog →</a></p></div>
- <div class="coll"><a class="card" data-season="xmas" href="/christmas-party-games-for-kids/"><div class="img" style="background-image:url(img/g_xmas.webp?v=3)"></div><div class="t"><span class="badge tb">Christmas</span><h3>Christmas Party Games for Kids</h3><p>Class and family party plans, games by age and printable games.</p><span class="more">Read the guide →</span></div></a><a class="card" data-val="1" href="/valentines-class-party-games/"><div class="img" style="background-image:url(img/vbingo_65.webp?v=3)"></div><div class="t"><span class="badge tb">Valentine's Day</span><h3>Valentine's Class Party Games</h3><p>A 45-minute party plan and printable games for ages 3–10.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/gentle-activities-for-seniors-with-dementia/"><div class="img" style="background-image:url(img/guide-seniors.webp?v=3)"></div><div class="t"><span class="badge tb">Seniors & care partners</span><h3>Gentle Activities for Seniors Living with Dementia</h3><p>Calm ideas and large-print printables to share at home.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/birthday-party-games-kids-8-11/"><div class="img" style="background-image:url(img/guide-bday-v3.webp?v=3)"></div><div class="t"><span class="badge tb">Birthday parties</span><h3>Birthday Party Games for Kids 8–11</h3><p>At-home adventure games kids solve together.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/screen-free-activities-for-kids/"><div class="img" style="background-image:url(img/g_screen.webp?v=3)"></div><div class="t"><span class="badge tb">Kids · ages 3–11</span><h3>Screen-Free Activities for Kids</h3><p>35 easy ideas for home and school breaks, sorted by age and mood.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/large-print-word-search-for-seniors/"><div class="img" style="background-image:url(img/paperbacks2.webp?v=3);background-position:center 80%"></div><div class="t"><span class="badge tb">Seniors</span><h3>Large Print Word Search for Seniors</h3><p>How to choose the right size and level, and enjoy puzzles together.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/conversation-starters-for-seniors/"><div class="img" style="background-image:url(img/seniors.webp?v=3)"></div><div class="t"><span class="badge tb">Seniors &amp; families</span><h3>Conversation Starters for Seniors</h3><p>48 gentle questions that spark stories on every visit.</p><span class="more">Read the guide →</span></div></a></div>
+ <div class="coll"><a class="card" data-season="xmas" href="/christmas-party-games-for-kids/"><div class="img" style="background-image:url(img/g_xmas.webp?v=4)"></div><div class="t"><span class="badge tb">Christmas</span><h3>Christmas Party Games for Kids</h3><p>Class and family party plans, games by age and printable games.</p><span class="more">Read the guide →</span></div></a><a class="card" data-val="1" href="/valentines-class-party-games/"><div class="img" style="background-image:url(img/vbingo_65.webp?v=4)"></div><div class="t"><span class="badge tb">Valentine's Day</span><h3>Valentine's Class Party Games</h3><p>A 45-minute party plan and printable games for ages 3–10.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/gentle-activities-for-seniors-with-dementia/"><div class="img" style="background-image:url(img/guide-seniors.webp?v=3)"></div><div class="t"><span class="badge tb">Seniors & care partners</span><h3>Gentle Activities for Seniors Living with Dementia</h3><p>Calm ideas and large-print printables to share at home.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/birthday-party-games-kids-8-11/"><div class="img" style="background-image:url(img/guide-bday-v3.webp?v=4)"></div><div class="t"><span class="badge tb">Birthday parties</span><h3>Birthday Party Games for Kids 8–11</h3><p>At-home adventure games kids solve together.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/screen-free-activities-for-kids/"><div class="img" style="background-image:url(img/g_screen.webp?v=4)"></div><div class="t"><span class="badge tb">Kids · ages 3–11</span><h3>Screen-Free Activities for Kids</h3><p>35 easy ideas for home and school breaks, sorted by age and mood.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/large-print-word-search-for-seniors/"><div class="img" style="background-image:url(img/paperbacks2.webp?v=4);background-position:center 80%"></div><div class="t"><span class="badge tb">Seniors</span><h3>Large Print Word Search for Seniors</h3><p>How to choose the right size and level, and enjoy puzzles together.</p><span class="more">Read the guide →</span></div></a><a class="card" href="/conversation-starters-for-seniors/"><div class="img" style="background-image:url(img/seniors.webp?v=3)"></div><div class="t"><span class="badge tb">Seniors &amp; families</span><h3>Conversation Starters for Seniors</h3><p>48 gentle questions that spark stories on every visit.</p><span class="more">Read the guide →</span></div></a></div>
 </div></section>
 
 <section id="newsletter" class="signup">
@@ -600,16 +596,6 @@ window.BV_PRODUCTS=[{"t": "Christmas Picture Bingo", "d": "Unique picture cards 
 <script>
 (function(){
  var now=new Date();
- // Etsy sale: 25% off everything. Shown only until the end time below, never after.
- var SALE={pct:25,end:new Date('2026-12-01T04:59:00Z')};
- var on=now<SALE.end;
- function f(x){return '$'+x.toFixed(2)}
- function sp(p){return Math.round(p*(100-SALE.pct))/100}
- if(on){
-  document.getElementById('salebar').hidden=false;
-  document.querySelectorAll('.pr').forEach(function(e){var p=parseFloat(e.dataset.p);e.innerHTML='<span class="vh">Regular price </span><s>'+f(p)+'</s><span class="vh"> Sale price </span>'+f(sp(p))});
-  document.querySelectorAll('.sv').forEach(function(e){var box=e.closest('.vlist');var b=box.querySelector('.vbundle .pr');var sum=0;box.querySelectorAll('li .pr').forEach(function(x){sum+=sp(parseFloat(x.dataset.p))});e.textContent=f(Math.round((sum-sp(parseFloat(b.dataset.p)))*100)/100)});
- }
  // Seasons: Christmas items hide after Dec 25; Valentine shows until Feb 14 and leads after Christmas.
  var y=now.getFullYear(),m=now.getMonth()+1,d=now.getDate();
  var xmas=(m===11)||(m===12&&d<=25);
@@ -617,7 +603,7 @@ window.BV_PRODUCTS=[{"t": "Christmas Picture Bingo", "d": "Unique picture cards 
  document.querySelectorAll('[data-season="xmas"]').forEach(function(e){if(!xmas)e.style.display='none'});
  document.querySelectorAll('[data-season="post"]').forEach(function(e){if(xmas)e.style.display='none'});
  document.querySelectorAll('[data-season="val"],[data-val]').forEach(function(e){if(!val)e.style.display='none'});
- window.BV_PRICE=function(p){if(!p)return '';return '<span class="pr">'+(on?'<span class="vh">Regular price </span><s>'+f(p)+'</s><span class="vh"> Sale price </span>'+f(sp(p)):f(p))+'</span>'};
+ window.BV_PRICE=function(p){if(!p)return '';return '<span class="pr">$'+p.toFixed(2)+'</span>'};
  window.BV_SEASON={xmas:xmas,val:val};
  if(!xmas){
   var v=document.getElementById('valentine'),c=document.getElementById('collections');
@@ -625,6 +611,7 @@ window.BV_PRODUCTS=[{"t": "Christmas Picture Bingo", "d": "Unique picture cards 
   document.getElementById('nl_h').textContent='Get 2 free large-print word searches';
   document.getElementById('nl_kind').textContent='';
   document.getElementById('nl_dl').setAttribute('href','free/BrainVault_Free_Large_Print_Word_Search.pdf');
+  var hb=document.querySelector('.hero .bg'),wi=new Image();wi.onload=function(){if(hb)hb.style.setProperty('background-image','url(img/hero-winter.webp?v=1)','important')};wi.src='img/hero-winter.webp?v=1';
  }
 })();
 </script>
