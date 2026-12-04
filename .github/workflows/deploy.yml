@@ -13,7 +13,7 @@ jobs:
         run: echo "ok=${{ secrets.CLOUDFLARE_API_TOKEN != '' }}" >> "$GITHUB_OUTPUT"
       - name: Prepare site folder
         if: steps.tok.outputs.ok == 'true'
-        run: rsync -a --exclude .git --exclude .github ./ dist/
+        run: rsync -a --exclude .git --exclude .github --exclude .claude ./ dist/
       - name: Deploy
         if: steps.tok.outputs.ok == 'true'
         uses: cloudflare/wrangler-action@v3
