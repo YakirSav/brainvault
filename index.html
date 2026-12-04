@@ -345,6 +345,7 @@ nav .links .btn-blue{margin-right:2px}
 .as-btn:hover,.as-btn:focus-visible{background:#1b2430;color:#fff!important}
 @media(max-width:860px){.asband{grid-template-columns:1fr;min-height:0}.as-img{aspect-ratio:16/10}.as-txt{padding:40px 24px 48px;text-align:center;align-items:center}.as-btn{align-self:center}.as-sub{font-size:16.5px}}
 @media(prefers-reduced-motion:reduce){.as-img img{transition:none}}
+.signup .a4l{margin:10px 0 0;font-size:13.5px}.signup .a4l a{color:#e6c886;text-decoration:underline}
 </style>
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png?v=3">
@@ -546,6 +547,7 @@ nav .links .btn-blue{margin-right:2px}
  <h2 id="nl_h">Get 2 free Christmas word searches</h2>
  <p>Download two large-print <span id="nl_kind">Christmas </span>word search puzzles with an answer key, ready to print. No signup and no email needed.</p>
  <a class="btn btn-gold" id="nl_dl" href="free/BrainVault_Free_Christmas_Word_Search.pdf" download>Download the free PDF</a>
+ <p class="a4l"><a id="nl_a4" href="free/BrainVault_Free_Christmas_Word_Search_A4.pdf" download>Download the A4 version</a></p>
  <div class="coupon">
  <p class="ck">Welcome offer</p>
  <h3>10% off your first order</h3>
@@ -610,7 +612,7 @@ window.BV_PRODUCTS=[{"t": "Christmas Picture Bingo", "d": "Unique picture cards 
   if(v&&c)c.parentNode.insertBefore(v,c.nextSibling);
   document.getElementById('nl_h').textContent='Get 2 free large-print word searches';
   document.getElementById('nl_kind').textContent='';
-  document.getElementById('nl_dl').setAttribute('href','free/BrainVault_Free_Large_Print_Word_Search.pdf');
+  document.getElementById('nl_dl').setAttribute('href','free/BrainVault_Free_Large_Print_Word_Search.pdf');document.getElementById('nl_a4').setAttribute('href','free/BrainVault_Free_Large_Print_Word_Search_A4.pdf');
   var hb=document.querySelector('.hero .bg'),wi=new Image();wi.onload=function(){if(hb)hb.style.setProperty('background-image','url(img/hero-winter.webp?v=1)','important')};wi.src='img/hero-winter.webp?v=1';
  }
 })();
