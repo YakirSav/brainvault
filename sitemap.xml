@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://brainvaultbooks.com/</loc><lastmod>2026-12-04</lastmod>
+  <url><loc>https://brainvaultbooks.com/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://brainvaultbooks.com/img/og.jpg</image:loc></image:image>
     <image:image><image:loc>https://brainvaultbooks.com/img/art/h-tide.webp</image:loc></image:image>
     <image:image><image:loc>https://brainvaultbooks.com/img/art/coffee-close.webp</image:loc></image:image>
@@ -61,7 +61,7 @@
     <image:image><image:loc>https://brainvaultbooks.com/peek/deck1/2.webp</image:loc></image:image>
     <image:image><image:loc>https://brainvaultbooks.com/img/cover43_golden.webp</image:loc></image:image>
   </url>
-  <url><loc>https://brainvaultbooks.com/blog/</loc><lastmod>2026-12-04</lastmod>
+  <url><loc>https://brainvaultbooks.com/blog/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://brainvaultbooks.com/img/g_xmas.webp</image:loc></image:image>
   </url>
   <url><loc>https://brainvaultbooks.com/hanukkah-activities-for-kids/</loc><lastmod>2026-11-30</lastmod>
@@ -76,7 +76,7 @@
     <image:image><image:loc>https://brainvaultbooks.com/peek/kids/1.webp</image:loc></image:image>
     <image:image><image:loc>https://brainvaultbooks.com/peek/hunt/1.webp</image:loc></image:image>
   </url>
-  <url><loc>https://brainvaultbooks.com/art/</loc><lastmod>2026-12-04</lastmod>
+  <url><loc>https://brainvaultbooks.com/art/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://brainvaultbooks.com/img/art/og-art.jpg</image:loc></image:image>
     <image:image><image:loc>https://brainvaultbooks.com/img/art/h-tide.webp</image:loc></image:image>
     <image:image><image:loc>https://brainvaultbooks.com/img/art/h-coffee.webp</image:loc></image:image>
@@ -166,5 +166,13 @@
   <url><loc>https://brainvaultbooks.com/free-printables/free-print-and-frame-cheat-sheet/</loc><lastmod>2026-12-04</lastmod>
     <image:image><image:loc>https://brainvaultbooks.com/img/free/print-and-frame-cheat-sheet-1.webp</image:loc></image:image>
     <image:image><image:loc>https://brainvaultbooks.com/img/free/print-and-frame-cheat-sheet-2.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://brainvaultbooks.com/1950s-retro-wall-art-decor-ideas/</loc><lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://brainvaultbooks.com/img/g_retro50s.webp</image:loc></image:image>
+    <image:image><image:loc>https://brainvaultbooks.com/img/art/b-mos.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://brainvaultbooks.com/valentine-junk-journal-ideas/</loc><lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://brainvaultbooks.com/img/g_valjournal.webp</image:loc></image:image>
+    <image:image><image:loc>https://brainvaultbooks.com/img/g_vek_characters.webp</image:loc></image:image>
   </url>
 </urlset>
