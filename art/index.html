@@ -484,7 +484,7 @@ body{background:var(--paper);color:var(--ink2)}
 .htext .abtn{background:var(--navy);color:#fff}.htext .abtn:hover{background:var(--blue)}
 .htext .aghost{border-color:#9aa6b3;color:var(--ink2)}.htext .aghost:hover{background:#eef1f5}
 .hdots{position:static!important;flex-direction:row!important;justify-content:center;align-items:center!important;gap:26px!important;padding-top:22px}
-.hd{color:#8a95a1!important;font-size:11.5px!important}.hd.on{color:var(--ink2)!important}.hd:after{display:none}
+.hd{color:#5f6a76!important;font-size:12.5px!important}.hd.on{color:var(--ink2)!important}.hd:after{display:none}
 .hd span{border-bottom:1px solid transparent;padding-bottom:4px}.hd.on span{border-color:var(--ink2)}
 .kick{color:#6b7480!important;letter-spacing:.2em!important}
 .intro{padding:90px 0 70px!important}
@@ -530,6 +530,10 @@ body{background:var(--paper);color:var(--ink2)}
 #retro-mosaic .pw img{aspect-ratio:2/3!important;object-fit:cover}
 .chead .ckind{font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#5b6773;line-height:1.5}
 @media(max-width:640px){.chead{padding-bottom:30px!important;row-gap:14px!important}.chead .ckind{font-size:13px}}
+.chead .cno{color:#66717d!important}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hpause{background:none;border:1px solid #c5ccd4;border-radius:999px;color:#2a3440;font:600 11.5px/1 inherit;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;cursor:pointer;min-height:32px}
+.hpause:focus-visible{outline:2px solid #1d3554;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -542,7 +546,7 @@ body{background:var(--paper);color:var(--ink2)}
 <main id="main">
 <header class="hero3">
  <div class="hslides"><picture class="hs on"><source media="(max-width:700px)" srcset="/img/art/hm-mos.webp?v=1"><img src="/img/art/h-mos.webp?v=1" alt="1950s Retro Mosaic gallery wall of six framed prints in a mid-century living room" width="1600" height="900" fetchpriority="high"></picture><picture class="hs"><source media="(max-width:700px)" srcset="/img/art/hm-tide.webp?v=15"><img src="/img/art/h-tide.webp?v=15" alt="Tidepool Studies prints styled in a room" width="1600" height="900" loading="lazy"></picture><picture class="hs"><source media="(max-width:700px)" srcset="/img/art/hm-italy.webp?v=15"><img src="/img/art/h-italy.webp?v=15" alt="Italian Pantry prints styled in a room" width="1600" height="900" loading="lazy"></picture><picture class="hs"><source media="(max-width:700px)" srcset="/img/art/hm-coffee.webp?v=15"><img src="/img/art/h-coffee.webp?v=15" alt="Retro Coffee Bar prints styled in a room" width="1600" height="900" loading="lazy"></picture></div>
- <div class="hdots"><a href="#retro-mosaic" class="hd on" data-i="0"><span>1950s Retro Mosaic</span></a><a href="#tidepool-studies" class="hd" data-i="1"><span>Tidepool Studies</span></a><a href="#italian-pantry" class="hd" data-i="2"><span>Italian Pantry</span></a><a href="#retro-coffee" class="hd" data-i="3"><span>Retro Coffee Bar</span></a></div>
+ <div class="hdots"><a href="#retro-mosaic" class="hd on" data-i="0"><span>1950s Retro Mosaic</span></a><a href="#tidepool-studies" class="hd" data-i="1"><span>Tidepool Studies</span></a><a href="#italian-pantry" class="hd" data-i="2"><span>Italian Pantry</span></a><a href="#retro-coffee" class="hd" data-i="3"><span>Retro Coffee Bar</span></a><button type="button" class="hpause" aria-pressed="false" aria-label="Pause slideshow">Pause</button></div>
  <div class="aw htext">
   <h1>Art for the walls you live with.</h1>
   <p>Printable wall art and vintage clipart from BrainVault. Download today, print at home or at a print shop, and frame it your way.</p>
@@ -555,7 +559,7 @@ body{background:var(--paper);color:var(--ink2)}
  <div class="ai">Our art is created with the help of generative AI tools, then chosen, refined and prepared for print by BrainVault.</div>
 </div></section>
 <div class="tiles"><a class="tile" href="#retro-mosaic"><div class="ti"><img src="/img/art/hm-mos.webp?v=1" alt="1950s retro mosaic printable wall art, set of 6 prints in a mid-century living room" loading="lazy" width="864" height="1080"></div><span>1950s Retro Mosaic</span><small>Set of 6 prints · $9.90</small></a><a class="tile" href="#tidepool-studies"><div class="ti"><img src="/img/art/hm-tide.webp?v=15" alt="Tidepool Studies printable coastal gallery wall, set of 6 prints" loading="lazy" width="864" height="1080"></div><span>Tidepool Studies</span><small>Set of 6 prints · $9.90</small></a><a class="tile" href="#italian-pantry"><div class="ti"><img src="/img/art/hm-italy.webp?v=15" alt="Italian Pantry printable kitchen still life wall art, set of 3" loading="lazy" width="864" height="1080"></div><span>Italian Pantry</span><small>Set of 3 prints · $7.90</small></a><a class="tile" href="#retro-coffee"><div class="ti"><img src="/img/art/hm-coffee.webp?v=15" alt="Retro Coffee Bar printable kitchen wall art, set of 3 prints" loading="lazy" width="864" height="1080"></div><span>Retro Coffee Bar</span><small>Set of 3 prints · $8.90</small></a><a class="tile" href="#coastal-clipart"><div class="ti"><img src="/img/art/hm-clip2.webp?v=15" alt="Coastal wedding clipart, vintage navy marine engravings PNG" loading="lazy" width="864" height="1080"></div><span>Coastal Wedding Clipart</span><small>24 clipart PNGs · $4.90</small></a></div>
-<div class="aw"><div class="steps3">
+<div class="aw"><h2 class="vh">How it works</h2><div class="steps3">
  <div><b>01</b><h3>Download</h3><p>Buy on Etsy and download the files right away. Each wall art set includes several frame ratios.</p></div>
  <div><b>02</b><h3>Print</h3><p>Print at home on matte or photo paper, or send the files to a local or online print shop.</p></div>
  <div><b>03</b><h3>Frame &amp; hang</h3><p>Use the ratio that matches your frame, and hang one piece or build a gallery wall.</p></div>
@@ -662,7 +666,7 @@ var tm=null;
 function go(n){if(n===i)return;var o=s[i];o.classList.add('out');o.classList.remove('on');d[i]&&d[i].classList.remove('on');setTimeout(function(){o.classList.remove('out')},1150);i=n;s[i].classList.add('on');d[i]&&d[i].classList.add('on')}
 function start(){if(!rm&&s.length>1&&!tm)tm=setInterval(function(){go((i+1)%s.length)},4600)}function stop(){clearInterval(tm);tm=null}
 s.forEach(function(x){var im=x.querySelector('img');if(im){im.loading='eager';im.decoding='async'}});
-document.addEventListener('visibilitychange',function(){document.hidden?stop():start()});start();
+var pb=document.querySelector('.hpause'),paused=rm;function setP(v){paused=v;if(pb){pb.setAttribute('aria-pressed',v?'true':'false');pb.textContent=v?'Play':'Pause';pb.setAttribute('aria-label',v?'Play slideshow':'Pause slideshow')}v?stop():start()}pb&&pb.addEventListener('click',function(){setP(!paused)});var hs=document.querySelector('.hslides');hs&&hs.addEventListener('focusin',stop);document.addEventListener('visibilitychange',function(){document.hidden?stop():(paused||start())});setP(paused);
 var nav=document.querySelector('.anav');function sc(){nav.classList.toggle('solid',window.scrollY>40)}window.addEventListener('scroll',sc,{passive:true});sc();
 var lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p'),items=[].slice.call(document.querySelectorAll('.lbopen')),cur=0,last=null;
 function show(k){cur=(k+items.length)%items.length;var b=items[cur];li.src=b.dataset.src;li.alt=b.querySelector('img').alt;lp.textContent=b.dataset.cap}
