@@ -56,3 +56,12 @@ Never put a page next to a product cover unless it is a real page FROM THAT PROD
    - Christmas/Valentine family and class games: fun and witty (rule 12), class pins speak to teachers.
 15. Art pins approved by the owner (2026-12-04): Retro Coffee Bar (4631097260), Italian Pantry (4631788293), Coastal Wedding Clipart (4631856978) and Tidepool (flagship). From 21.12 one art pin a day on the board "Printable Wall Art", voice per rule 14 (professional, inviting, selling). No new art products are being made.
 16. Pin designs ONLY through ChatGPT, run by Claude in ChatGPT on the owner's computer via Claude in Chrome (owner, 2026-12-04, repeated). Never draw or generate pin designs in code or with any other tool; Claude only prepares the prompt + real references, then QA and pixel-fixes of product material.
+
+## Click formula (owner, 2026-12-05) – addition to the strategy update
+Cheeky/funny pins are good for saves; OUTBOUND CLICKS come from a pin that answers the problem the buyer is searching for and shows exactly what they get. Every pin:
+1. Text on the pin = the buyer's problem/question as they search it, with exact audience and age ("Birthday Party Game Kids Actually Love — Ages 8–11", "What to Talk About When Visiting Grandma").
+2. Small line under it = numbers from the product (quantity, players, age, prep time) – e.g. "7 detective puzzles · 4–12 players · print tonight", "72 large-print conversation cards · no right or wrong answers".
+3. Image = the real product IN USE (the actual pages/cards on the table, hands using them), not just mood.
+4. Button = 2–3-word CTA ("Print & Play", "Print & Share Stories", "Get it on Amazon").
+5. Pin title, description and alt text = the same keywords, main keyword first (e.g. title "Kids Detective Birthday Party Game Printable, Ages 8–11"; keywords: kids birthday party games, detective party, at home birthday ideas).
+Cheeky pins continue, but they too must show the product clearly so the viewer understands what it is. Every number must match the product (verify before use). Dementia products: no medical promise. After 30 days compare outbound clicks of cheeky pins vs formula pins and scale what works – so produce BOTH types for each flagship (A/B), tagged in pins_log.md as [cheeky] or [formula].
