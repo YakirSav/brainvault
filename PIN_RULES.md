@@ -86,3 +86,11 @@ Cheeky pins continue, but they too must show the product clearly so the viewer u
 - Senior, dementia and party-kit products are evergreen: they keep getting pins all year, not only on launch day.
 - Every product gets 2–4 different pins, a few weeks apart.
 - Sunday report: which new products got pins, and which pins bring outbound clicks.
+
+## Free-printable pins to the website (owner approved 2026-12-05)
+Goal: traffic to brainvaultbooks.com itself (each free-printable page has the email signup and links to the matching Etsy product).
+- One free-printable pin a day, in addition to the product pins. Link = the site page (https://brainvaultbooks.com/free-printables/<slug>/ or the matching guide), never the PDF file directly.
+- Bold FREE PRINTABLE sticker (rule 8). Image = the real printable page, straight and readable, in use on a table. Headline = what the reader searches ("Free Large Print Word Search for Seniors", "Free Winter Word Search for Kids, Ages 6–10"); small line = exact contents (e.g. "2 puzzles · answer key · US Letter & A4"). Button: "Free Download".
+- Rotation by season: now – winter word search, large-print word search, conversation starters, I'm Bored jar, Valentine word search (from late Dec), New Year's Eve pack (until 31.12); from mid-Feb – free Easter word search and spring large-print word search; from mid-March – Mother's Day word search and the Mother's Day guide for seniors.
+- Boards: Printable Activities for Kids (kids), brain games for seniors / puzzle boards (seniors), seasonal boards when relevant.
+- Tag in log/pins_log.md as [free]; measure outbound clicks to the site the same way (Sunday report lists top [free] pins).
