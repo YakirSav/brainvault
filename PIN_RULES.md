@@ -79,3 +79,10 @@ Cheeky pins continue, but they too must show the product clearly so the viewer u
 - Audience: teachers planning class parties and parents. Keywords: valentine class party games, valentine bingo for kids, classroom valentine activities.
 - When the $1 Valentine bingo sample product goes live: a pin with "Try it for $1" linking to that sample product.
 - Use the click formula: problem headline, real product in use, product numbers, 2–3-word button.
+
+## New-product pin plan, Jan–Mar 2027 (owner, 2026-12-05)
+- Every new product gets a pin ON THE DAY it goes live in the shop, using the click formula (problem, real product in use, numbers, button).
+- Holidays: start pins 6–8 weeks before each holiday – St. Patrick's Day (17.3) from late January; Easter (28.3) from mid-February; Mother's Day (9.5) from mid-March.
+- Senior, dementia and party-kit products are evergreen: they keep getting pins all year, not only on launch day.
+- Every product gets 2–4 different pins, a few weeks apart.
+- Sunday report: which new products got pins, and which pins bring outbound clicks.
