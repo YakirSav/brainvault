@@ -65,3 +65,10 @@ Cheeky/funny pins are good for saves; OUTBOUND CLICKS come from a pin that answe
 4. Button = 2–3-word CTA ("Print & Play", "Print & Share Stories", "Get it on Amazon").
 5. Pin title, description and alt text = the same keywords, main keyword first (e.g. title "Kids Detective Birthday Party Game Printable, Ages 8–11"; keywords: kids birthday party games, detective party, at home birthday ideas).
 Cheeky pins continue, but they too must show the product clearly so the viewer understands what it is. Every number must match the product (verify before use). Dementia products: no medical promise. After 30 days compare outbound clicks of cheeky pins vs formula pins and scale what works – so produce BOTH types for each flagship (A/B), tagged in pins_log.md as [cheeky] or [formula].
+
+## How to measure which pins work (owner, 2026-12-05)
+1. Pinterest Analytics (business account, via Chrome until API access is approved): Analytics → Overview → last 30 days → Top Pins sorted by Outbound clicks. Outbound clicks = main metric (pin → product page). Saves = interest signal. Impressions = exposure; many impressions with few clicks = seen but not convincing.
+2. Etsy Stats: Shop Manager → Stats → Traffic sources → Pinterest – visits, favorites and orders from Pinterest, per product. This is the final metric. (Claude never opens Etsy in a browser: take it from the Etsy API where available, otherwise the owner sends a screenshot of that Stats page.)
+3. Timing: never judge a pin before 2–4 weeks. Every Sunday report: top 5 pins by outbound clicks + Pinterest visits in Etsy. Big reviews on day 30, 60 and 90.
+4. Action by result: many clicks → 2–3 new variations in the same style (new image, text, keywords). Many impressions, few clicks → change the on-pin headline and image so the product is visible. Few impressions → change keywords, title and board. No clicks after 30 days → stop that style.
+5. Day 30: compare [cheeky] vs [formula] pins; scale whatever brings more outbound clicks and sales.
