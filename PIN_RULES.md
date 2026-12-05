@@ -72,3 +72,10 @@ Cheeky pins continue, but they too must show the product clearly so the viewer u
 3. Timing: never judge a pin before 2–4 weeks. Every Sunday report: top 5 pins by outbound clicks + Pinterest visits in Etsy. Big reviews on day 30, 60 and 90.
 4. Action by result: many clicks → 2–3 new variations in the same style (new image, text, keywords). Many impressions, few clicks → change the on-pin headline and image so the product is visible. Few impressions → change keywords, title and board. No clicks after 30 days → stop that style.
 5. Day 30: compare [cheeky] vs [formula] pins; scale whatever brings more outbound clicks and sales.
+
+## Valentine schedule change (owner, 2026-12-05) – overrides strategy rule 7
+- From today until 20.12: ONE Valentine pin every day (Valentine Picture Bingo 4625492854, Valentine Scavenger Hunt "Great Heart Hunt" 4625637170, Pass the Valentine Left-Right 4625373820), alongside the Christmas and flagship pins.
+- From 21.12: Valentine becomes the main focus – at least half of the daily pins.
+- Audience: teachers planning class parties and parents. Keywords: valentine class party games, valentine bingo for kids, classroom valentine activities.
+- When the $1 Valentine bingo sample product goes live: a pin with "Try it for $1" linking to that sample product.
+- Use the click formula: problem headline, real product in use, product numbers, 2–3-word button.
