@@ -507,11 +507,7 @@ nav .links a{white-space:nowrap}
  <div style="font-size:12.5px;opacity:.8;margin-top:10px">The term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.</div>
  <div>© <span class="yr">2026</span> BrainVault Publications. All rights reserved.</div>
 <script>for(const e of document.querySelectorAll(".yr"))e.textContent=new Date().getFullYear()</script></footer>
-<script>
-(function(){var end=new Date('2026-12-01T04:59:00Z');if(new Date()>=end)return;
- function f(x){return '$'+x.toFixed(2)}
- document.querySelectorAll('.pr').forEach(function(e){var p=parseFloat(e.dataset.p);e.innerHTML='<span class="vh">Regular price </span><s>'+f(p)+'</s><span class="vh"> Sale price </span>'+f(Math.round(p*75)/100)});})();
-</script>
+
 <script>
 document.querySelectorAll('.coupon .copy').forEach(function(b){b.addEventListener('click',function(){var c=b.dataset.copy,ok=function(){b.textContent='Copied!';var s=document.getElementById('cp_ok');if(s)s.textContent='Code copied';setTimeout(function(){b.textContent='Copy code'},2200)};
  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(c).then(ok,function(){fb()})}else fb();
