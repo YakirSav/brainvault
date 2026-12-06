@@ -10,3 +10,12 @@
 2026-12-06: Weekly report. Pinterest last 30d: 253 impressions, 2 outbound clicks, 0 saves, 38 pins. Top clicks: Christmas Picture Bingo 50 cards (1 click/42 impr), Birthday Gem Hunt (1/10); all others 0. All pins <2 weeks old - no judging yet. New Etsy listings this week without a launch pin: Valentine Bingo Mini Sample $1 (4633091151 - due 'Try it for $1' pin), Golden Years Etsy 4630953428, Nostalgia Etsy 4630944059, Christmas Sudoku 4630373724, Tidepool 4631830656, Italian Pantry 4631788293, Coastal Wedding Clipart 4631856978, + new art/clipart (Italian Kitchen x3, Amalfi Lemon, 1950s Retro, Wildflower, Valentine Ephemera). KDP Trivia/Parlor live 05.12, pins scheduled 06-11.12. Etsy Pinterest-traffic screenshot requested from owner.
 2026-12-13: Weekly report. Pinterest last 30d: 485 impressions, 17 engagements, 4 outbound clicks, 0 saves, 49 pins with data (+47 scheduled). Outbound clicks: Conversation Cards 72 large-print (1/16 impr), 12 No-Prep Christmas Party Games guide (1/52), Birthday Gem Hunt (1/19), Christmas Picture Bingo 50 cards (1/72); all others 0. High impr/no clicks (>=2 wks): Dementia free guide 36/0, Golden Years 22/0, Xmas kids activity video 22/0. Valentine/KDP formula pins 1-2 impr but <2 wks - not judged. New this week without a pin found: Kids Valentine Party Games bundle 4638235326 (12.12), Royal Pet Portrait 4638820650 (12.12, outside strategy - ask owner), St. Patrick's Scavenger Hunt 4633944996 (06.12). Backlog pinned: Valentine $1 sample (x2), Italian Kitchen 3/6/9, Amalfi, Wildflower, Retro Coffee, Christmas Sudoku. No pin found yet: Detective kit 4625823838 (flagship), Tidepool 4631830656, 1950s Retro Wall Art 4632711068. No new KDP titles. Etsy Pinterest-traffic screenshot requested again.
 2026-12-06: Scheduled Valentine Bingo MINI $1 sample 4633091151 (owner's kit, new board 'Valentine Kids Party Games & Printables', 21:00, AI on, alt set): pin1 06.12; pin2 09.12; pin3 12.12; pin4 15.12; video 18.12 (re-encoded <3.8MB, cover = BINGO frame).
+
+## Art pins (scheduled 2026-12-06, 18:00, AI label on)
+| Date | Product | Listing | Board |
+|---|---|---|---|
+| 07.12 | Wildflower Botanical Clipart | 4633288758 | Vintage Wedding Clipart & Stationery |
+| 08.12 | Amalfi Lemons | (Amalfi listing) | Printable Kitchen Wall Art |
+| 09.12 | Italian Pantry Set of 6 | 4633342944 | Printable Kitchen Wall Art |
+| 10.12 | Italian Pantry II Set of 3 | 4633383817 | Printable Kitchen Wall Art |
+| 11.12 | Italian Kitchen Collection Set of 9 | 4633389418 | Printable Kitchen Wall Art |
