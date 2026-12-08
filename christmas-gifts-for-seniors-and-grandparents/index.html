@@ -419,7 +419,7 @@ nav .links a{white-space:nowrap}
 <li><b>A standing date.</b> A homemade voucher for a weekly call, a monthly lunch or a ride to church is a gift that keeps arriving.</li>
 </ol>
 </section>
-<!--bvjoin--><aside class="bvjoin" aria-labelledby="bvj_h"><p class="bvj-k">Free · optional</p><h2 id="bvj_h">Get a new free printable every month</h2><p>One friendly email a month with a new free printable, our newest games and books, and the occasional offer. Unsubscribe anytime.</p><form class="bvj-f" action="https://app.kit.com/forms/10288699/subscriptions" method="post" novalidate><label class="bvj-vh" for="bvj_e">Email address</label><input type="email" id="bvj_e" name="email_address" required placeholder="Your email address" autocomplete="email"><button type="submit">Send me free printables</button></form><p class="bvj-ok" role="status" aria-live="polite"></p><small>We'll email you a link to confirm first. See our <a href="/privacy/#email-list">Privacy Policy</a>.</small></aside>
+<!--bvjoin--><aside class="bvjoin" aria-labelledby="bvj_h"><p class="bvj-k">Free · optional</p><h2 id="bvj_h">Join the list for new free printables</h2><p>Hear about new free printables, games and books. Unsubscribe anytime.</p><form class="bvj-f" action="https://app.kit.com/forms/10288699/subscriptions" method="post" novalidate><label class="bvj-vh" for="bvj_e">Email address</label><input type="email" id="bvj_e" name="email_address" required placeholder="Your email address" autocomplete="email"><button type="submit">Send me free printables</button></form><p class="bvj-ok" role="status" aria-live="polite"></p><small>We'll email you a link to confirm first. See our <a href="/privacy/#email-list">Privacy Policy</a>.</small></aside>
 <script>(function(){var a=document.currentScript.previousElementSibling,f=a.querySelector('form'),e=f.querySelector('input'),b=f.querySelector('button'),ok=a.querySelector('.bvj-ok');function m(t,x){ok.textContent=t;ok.className='bvj-ok show'+(x?' bad':'')}f.addEventListener('submit',function(v){v.preventDefault();var s=e.value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s)){e.classList.add('err');m('Please enter a valid email address.',1);e.focus();return}e.classList.remove('err');b.disabled=true;b.textContent='Sending…';var d=new FormData();d.append('email_address',s);fetch(f.action,{method:'POST',body:d,headers:{Accept:'application/json'},credentials:'omit'}).then(function(r){return r.json()}).then(function(j){if(j&&j.status==='success'){f.style.display='none';m('Almost done! Check your inbox for an email from BrainVault Publications and click the confirmation link.')}else{m((j&&j.errors&&j.errors.messages&&j.errors.messages[0])||'Something went wrong. Please try again.',1);b.disabled=false;b.textContent='Send me free printables'}}).catch(function(){f.submit()})})})();</script>
 <section id="puzzles"><h2>Puzzles and quiet activities</h2>
 <ol start="5">
@@ -478,7 +478,7 @@ nav .links a{white-space:nowrap}
  <div class="coupon">
  <p class="ck">Welcome offer</p>
  <h3>10% off your first order</h3>
- <p>Join our email list and we'll send you a 10% off code for your first order in our Etsy shop, plus a new free printable every month.</p>
+ <p>Join our email list and we'll send you a 10% off code for your first order in our Etsy shop, plus news about new free printables.</p>
  <div class="shop"><a class="btn btn-gold" href="#bvj_h">Join and get 10% off</a></div>
  <small>One code per buyer, for a first order in our Etsy shop only. <a href="/terms/">Terms</a></small>
 </div>
