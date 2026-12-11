@@ -535,7 +535,9 @@ body{background:var(--paper);color:var(--ink2)}
 .hpause{background:none;border:1px solid #c5ccd4;border-radius:999px;color:#2a3440;font:600 11.5px/1 inherit;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;cursor:pointer;min-height:32px}
 .hpause:focus-visible{outline:2px solid #1d3554;outline-offset:2px}
 .aa11y{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#eef4fb;border-radius:50%}.aa11y:hover{color:#a9c7e6}.aa11y:focus-visible{outline:2px solid #a9c7e6;outline-offset:2px}
-footer img{max-width:100%;height:auto}</style>
+footer img{max-width:100%;height:auto}@media (min-width:701px){.hslides{max-height:none!important}}
+@media (min-width:701px){.aend{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;padding:0!important}.aend .aw{width:100%}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -746,7 +748,7 @@ document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))
 </script>
 <footer>
  <img src="/img/logo_art_studio.webp?v=4" alt="BrainVault Art Studio" style="height:80px;width:auto">
- <div class="fl"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/art/" aria-current="page">Art Studio</a><a href="/accessibility/">Accessibility</a><a href="https://www.etsy.com/shop/BrainVaultBooks">Etsy Shop</a><a href="https://www.pinterest.com/brainvaultbooks/">Pinterest</a><a href="mailto:hello@brainvaultbooks.com">Contact</a><a href="/accessibility/">Accessibility</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms &amp; License</a></div>
+ <div class="fl"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/art/" aria-current="page">Art Studio</a><a href="https://www.etsy.com/shop/BrainVaultBooks">Etsy Shop</a><a href="https://www.pinterest.com/brainvaultbooks/">Pinterest</a><a href="mailto:hello@brainvaultbooks.com">Contact</a><a href="/accessibility/">Accessibility</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms &amp; License</a></div>
  <div style="font-size:12.5px;opacity:.8;margin-top:10px">The term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.</div>
  <div>© <span class="yr">2026</span> BrainVault Publications. All rights reserved.</div>
 <script>for(const e of document.querySelectorAll(".yr"))e.textContent=new Date().getFullYear()</script></footer>
