@@ -1,0 +1,19 @@
+# BrainVault site (brainvaultbooks.com)
+
+## Articles: standing rule from the owner (2026-12-13)
+
+Every article on the site must always be:
+
+- **High quality, interesting and original**, and give the reader real value (practical, specific ideas, not filler).
+- **Not AI-looking.** Write like a person who has done this: concrete details, varied sentence length, no stock phrases ("whether you're...", "perfect for", "delve", "elevate", "magical", "unforgettable", "in today's world"), no exclamation-mark enthusiasm, no generic summaries.
+- **Not copied from any other article, not even one sentence.** Never build a new article by reusing another article's text. Shared site components are fine and the checker skips most of them: the free-printable box, the email signup box, product cards and Buy buttons, bundle boxes, the "More ideas" link list, FAQ question titles, the disclaimer note and the footer. Everything else must be written fresh.
+- **Not short.** Match the depth of the site's existing articles: the checker counts about 2,000 to 3,000 words of article text for most of them.
+- **Fact-checked.** Every factual claim (dates, history, health or safety) links to a real source that was actually opened and checked.
+
+Before merging any new or edited article, run:
+
+```
+python3 .claude/tools/article_dupes.py <article>/index.html
+```
+
+It must report `0 shared` (a remaining line is acceptable only if it is a product description or Buy button). To check the whole site at once, pass every article's index.html. Then read the article through once as a reader and fix anything that sounds generic.
