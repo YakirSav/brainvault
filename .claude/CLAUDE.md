@@ -17,3 +17,12 @@ python3 .claude/tools/article_dupes.py <article>/index.html
 ```
 
 It must report `0 shared` (a remaining line is acceptable only if it is a product description or Buy button). To check the whole site at once, pass every article's index.html. Then read the article through once as a reader and fix anything that sounds generic.
+
+## New shop products get an article (owner's standing rule, 2026-12-15)
+
+Watch the Etsy shop for new products. Every new product that no page links to, or that only appears on a catalog page (home, /art/), gets:
+
+- **A place on the site, but never at the top**: not the first thing on the home page and not first in a list.
+- **Its own article**, written to fit the product's character (fun for games, professional for books, artistic for art), giving real value and sounding human, under all the article rules above.
+
+Small samples (such as a $1 mini sample) and size variants of a product that is already covered do not need their own article.
