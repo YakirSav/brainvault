@@ -20,9 +20,11 @@ It must report `0 shared` (a remaining line is acceptable only if it is a produc
 
 ## New shop products get an article (owner's standing rule, 2026-12-15)
 
-Watch the Etsy shop for new products. Every new product that no page links to, or that only appears on a catalog page (home, /art/), gets:
+Check the Etsy shop for new products every day (a daily scheduled run does this; owner's rule, 2026-12-15). Every new product that no page links to, or that only appears on a catalog page (home, /art/), gets:
 
 - **A place on the site, but never at the top**: not the first thing on the home page and not first in a list.
 - **Its own article**, written to fit the product's character (fun for games, professional for books, artistic for art), giving real value and sounding human, under all the article rules above.
 
 Small samples (such as a $1 mini sample) and size variants of a product that is already covered do not need their own article.
+
+Every new-product article ends (before the FAQ and Sources) with a product section showing the product's real photos and a clear Buy link to its Etsy listing at the current price. After publishing, the new URLs are submitted for indexing: IndexNow on deploy (Bing and others) and "Request indexing" in Google Search Console when a browser is available.
