@@ -102,3 +102,11 @@ Owner: "תתחיל לעשות פינים אוטומטית לפי התכנית, �
 - Design ONLY in ChatGPT Work mode on the owner's computer (Claude in Chrome), one new chat per product named after it. Claude gives the prompt + real reference images (product pages/cards straight from the Etsy gallery or product files, logo); ChatGPT designs; Claude downloads via the Downloads folder, pastes the real product pages in where needed, adds the original logo if ChatGPT's is blurry, and runs the full QA (facts vs listing, spelling, no text over people, no cut/covered pages, no price, phone-readable lettering – no plain or script fonts that are hard to read, wow design, headline contains the main keyword and is funny/cheeky for kids & party, professional for art, warm for seniors). At most 2 fix rounds per pin; drop a pin that still fails and say so.
 - Schedule in Pinterest (account BrainVault Publications): title (keyword first, ≤100), 2–3 sentence description with long-tail keywords, alt text, board, direct Etsy listing link, AI-modified ON (+ AI person ON when people/hands appear), verify each on the Scheduled pins page.
 - Never change or delete existing pins, never open Etsy in a browser (Etsy data only via the API), never enter passwords.
+
+## Daily quota from 24.12 (owner, 2026-12-16) – overrides "at most 4 product pins a day"
+Owner: "מ24 תתחיל עם 4 פינים ביום etsy + 2 אמזון לשבוע".
+- From 24.12.2026: every day = 4 Etsy product pins + 2 Amazon (KDP book) pins. Pins already scheduled on a day count toward that day's quota (check the Scheduled pins page first; never move or delete them).
+- First week covered: 24.12–30.12. After that, each weekly run keeps the same quota for the next 7 unscheduled days.
+- Amazon pins link to the book's Amazon page (amazon.com/dp/<ASIN>), button "Get it on Amazon", board Brain Games & Activities for Seniors (or Christmas Party Ideas for the party/trivia books while still seasonal). Known ASINs: Golden Years B0HSNGZCV6, Jukebox B0HSLXS4R6, Nostalgia B0HSFCQBXR, Parlor/Christmas books per log – verify each ASIN is live on Amazon before scheduling.
+- No Christmas-themed pins dated after 25.12. Etsy focus for late Dec: Valentine (main), New Year, evergreen seniors/dementia, wall art, bridal, pet portrait.
+- Spread times across the day (e.g. 10:00, 12:00, 14:00, 16:00, 18:00, 20:00 Israel time), never double-book a time.

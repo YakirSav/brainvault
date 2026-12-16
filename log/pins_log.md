@@ -87,3 +87,4 @@ Numbers checked against listing titles/descriptions and gallery images (product 
 - 18.12 19:00 B (outdoor picture + indoor riddle; no outdoor riddle page available) board Christmas Games for Kids
 - 20.12 19:00 C (indoor picture + indoor riddle) NEW board Christmas Activities for Kids
 - 17.12 19:00 VIDEO pin (owner's pinA_video_1080.mp4, 10s, re-encoded crf21 to fit upload; Kling watermark kept per owner OK) Christmas Scavenger Hunt 4624778696, board Christmas Games for Kids, AI label on. Verified in scheduled list.
+2026-12-16: owner set quota from 24.12: 4 Etsy + 2 Amazon pins a day, first week 24–30.12 (see PIN_RULES).
