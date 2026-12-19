@@ -27,4 +27,6 @@ Check the Etsy shop for new products every day (a daily scheduled run does this;
 
 Small samples (such as a $1 mini sample) and size variants of a product that is already covered do not need their own article.
 
+**Wall art and other Art Studio products** also go on /art/ in every place a collection appears (owner, 2026-12-19: "למה לא הכנסת לתמונות המעברים"): a collection section (banner, works, price, download details), a tile in the collections grid, a slide in the top hero slideshow (desktop h-*.webp 1600×900 and mobile hm-*.webp 864×1080, plus its dot), and the ItemList schema. Every product image must show the artwork whole on phone and desktop: check it at 390px and 1366px before merging.
+
 Every new-product article ends (before the FAQ and Sources) with a product section showing the product's real photos and a clear Buy link to its Etsy listing at the current price. After publishing, the new URLs are submitted for indexing: IndexNow on deploy (Bing and others) and "Request indexing" in Google Search Console when a browser is available.
