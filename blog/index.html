@@ -426,5 +426,18 @@ document.querySelectorAll('.coupon .copy').forEach(function(b){b.addEventListene
 cs.forEach(function(c){c.addEventListener('click',function(){var f=c.dataset.f,n=0;cs.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
 cards.forEach(function(k){var show=f==='all'||k.dataset.cat===f;k.hidden=!show;if(show)n++});st.textContent=n+(n===1?' article':' articles')+' shown'})})})();
 </script>
+<script>
+/* Seasonal order: outside Nov 1–Dec 25 the Christmas articles move to the end; Dec 26–Feb 14 Valentine articles lead (New Year first until Dec 31). */
+(function(){var g=document.getElementById('bgrid');if(!g)return;var n=new Date(),m=n.getMonth()+1,d=n.getDate();
+ var xs=(m===11)||(m===12&&d<=25);if(xs)return;var vs=(m===12)||m===1||(m===2&&d<=14);
+ var cards=[].slice.call(g.querySelectorAll('a.card'));function h(c){return c.getAttribute('href')||''}
+ var xm=cards.filter(function(c){return /christmas/.test(h(c))});
+ var lead=cards.filter(function(c){return /valentine/.test(h(c))});
+ var ny=cards.filter(function(c){return /new-years-eve|winter-activities/.test(h(c))});
+ if(!vs){lead=[]}else if(m===12){lead=ny.concat(lead)}else{lead=lead.concat(ny)}
+ for(var i=lead.length-1;i>=0;i--)g.insertBefore(lead[i],g.firstChild);
+ xm.forEach(function(c){g.appendChild(c)});
+})();
+</script>
 </body>
 </html>
