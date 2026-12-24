@@ -1,0 +1,29 @@
+name: traffic probe
+on:
+  push:
+    branches: [traffic-probe]
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Query Cloudflare Web Analytics (read-only)
+        env:
+          T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          cat > q.py <<'PY'
+          import json,os,urllib.request
+          A="6c6aad36ce471412ad857237fe0e02a9"
+          def q(sel,flt,dims,lim=30,order="count_DESC"):
+              body="{ viewer { accounts(filter:{accountTag:\"%s\"}) { x: %s(limit:%d, filter:{%s}, orderBy:[%s]) { count %s dimensions { %s } } } } }"%(A,sel,lim,flt,order,"sum { visits }" if sel.startswith("rum") else "",dims)
+              r=urllib.request.Request("https://api.cloudflare.com/client/v4/graphql",data=json.dumps({"query":body}).encode(),headers={"Authorization":"Bearer "+os.environ["T"],"Content-Type":"application/json"})
+              try: print("RES",dims,urllib.request.urlopen(r).read().decode()[:4000])
+              except Exception as e: print("RES",dims,"ERR",e)
+          W='date_geq:"2026-11-24", date_leq:"2026-12-24"'
+          H=W+', requestHost:"brainvaultbooks.com"'
+          q("rumPageloadEventsAdaptiveGroups",W,"siteTag requestHost",20)
+          q("rumPageloadEventsAdaptiveGroups",H,"date",40,"date_ASC")
+          q("rumPageloadEventsAdaptiveGroups",H,"requestPath",25)
+          q("rumPageloadEventsAdaptiveGroups",H,"refererHost",20)
+          q("rumPageloadEventsAdaptiveGroups",H,"countryName",12)
+          PY
+          python3 q.py
